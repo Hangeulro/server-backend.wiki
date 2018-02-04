@@ -2,12 +2,12 @@
 
 #common response
 
-  HTTP 200: Success
+  * HTTP 200: Success
 
-  HTTP 400: Params Missing
+  * HTTP 400: Params Missing
 
-  HTTP 401: Bad Request
+  * HTTP 401: Bad Request
 
-  HTTP 404: not found
+  * HTTP 404: not found
 
-  HTTP 500: DB error
+  * HTTP 500: DB error
